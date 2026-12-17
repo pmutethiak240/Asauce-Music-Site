@@ -8,3 +8,39 @@ body {
 h1 {
     color: #ffb000;
 }
+
+.beat {
+    background-color: #1e1e1e;
+    border-radius: 8px;
+    padding: 16px;
+    margin: 20px auto;
+    max-width: 400px;
+}
+
+a {
+    color: #ffb000;
+}
+
+a:visited {
+    color: #cc8c00;
+}
+
+a:hover {
+    color: #ffd34d;
+    text-decoration: underline;
+}
+
+a:active {
+    color: #ffffff;
+}
+
+a:focus-visible {
+    outline: 2px solid #ffb000;
+    outline-offset: 3px;
+}
+
+/* nav a[aria-current="page"] {
+    font-weight: bold;
+    border-bottom: 2px solid #ffb000;
+} */
+
